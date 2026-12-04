@@ -29,10 +29,10 @@
   .node{cursor:pointer;outline:none}
   .node:focus circle.main,.node:hover circle.main{stroke:var(--gold);stroke-width:6}
   .node text{pointer-events:none}
-  .lbl{font-family:var(--sans);font-size:24px;fill:var(--ink)}
+  .lbl{font-family:var(--sans);font-size:24px;fill:var(--ink);paint-order:stroke;stroke:#F3F0E4;stroke-width:7px;stroke-linejoin:round}
   .lbl-b{font-family:var(--sans);font-size:24px;fill:var(--dark);font-weight:600}
   .ttl{font-family:var(--serif);font-size:30px;font-weight:700}
-  .num{font-family:var(--sans);font-size:17px;font-weight:700}
+  .num{font-family:var(--sans);font-size:28px;font-weight:700}
   .tiny{font-family:var(--sans);font-size:20px;font-weight:600;letter-spacing:.08em}
   .note{font-family:var(--serif);font-style:italic;font-size:21px;fill:var(--brown)}
   .timeline text{font-family:var(--sans);font-size:19px;letter-spacing:.12em;fill:var(--dark);font-weight:600}
@@ -118,7 +118,7 @@
       <line x1="602" y1="470" x2="682" y2="470" stroke="#8F6E3A" stroke-width="5" stroke-dasharray="4 10" marker-end="url(#ah)"/>
       <line x1="902" y1="470" x2="962" y2="470" stroke="#8F6E3A" stroke-width="5" stroke-dasharray="4 10" marker-end="url(#ah)"/>
       <path d="M1228,380 L1340,300" fill="none" stroke="#8F6E3A" stroke-width="5" stroke-dasharray="4 10" marker-end="url(#ah)"/>
-      <line x1="1460" y1="342" x2="1460" y2="482" stroke="#8F6E3A" stroke-width="5" stroke-dasharray="4 10" marker-end="url(#ah)"/>
+      <line x1="1460" y1="342" x2="1460" y2="586" stroke="#8F6E3A" stroke-width="5" stroke-dasharray="4 10" marker-end="url(#ah)"/>
       <path d="M1525,645 L1690,545" fill="none" stroke="#8F6E3A" stroke-width="5" stroke-dasharray="4 10" marker-end="url(#ah)"/>
       <line x1="1925" y1="500" x2="2060" y2="545" stroke="#8F6E3A" stroke-width="5" stroke-dasharray="4 10" marker-end="url(#ah)"/>
 
@@ -134,37 +134,38 @@
       <g class="node" data-stage="1" tabindex="0" role="button" aria-label="1. Desenhar a cadeira">
         <circle class="main" cx="210" cy="470" r="110" fill="#A9C4A4"/>
         <text class="num" x="210" y="418" text-anchor="middle" fill="#0E2C24">1</text>
-        <text class="lbl-b" x="210" y="468" text-anchor="middle">Desenhar</text>
-        <text class="lbl-b" x="210" y="506" text-anchor="middle">a cadeira</text>
+        <text class="ttl" x="210" y="468" text-anchor="middle" fill="#0E2C24" style="font-size:30px">Desenhar</text>
+        <text class="ttl" x="210" y="506" text-anchor="middle" fill="#0E2C24" style="font-size:30px">a cadeira</text>
       </g>
       <text class="lbl" x="110" y="210">● O que entrega</text>
-      <text class="lbl" x="110" y="252">● Comportamento</text>
-      <text class="lbl" x="110" y="294">● Indicador</text>
+      <text class="lbl" x="110" y="252">● Habilidades e atitudes</text>
+      <text class="lbl" x="110" y="294">● Sucesso em 90 dias</text>
 
       <!-- Etapa 2 -->
       <g class="node" data-stage="2" tabindex="0" role="button" aria-label="2. Selecionar">
         <circle class="main" cx="500" cy="470" r="100" fill="#C3A862"/>
         <text class="num" x="500" y="418" text-anchor="middle" fill="#0E2C24">2</text>
-        <text class="lbl-b" x="500" y="480" text-anchor="middle" style="font-size:22px">Selecionar</text>
+        <text class="ttl" x="500" y="480" text-anchor="middle" fill="#0E2C24" style="font-size:30px">Selecionar</text>
       </g>
-      <text class="lbl" x="420" y="620">● Histórico</text>
-      <text class="lbl" x="420" y="662">● Três erros</text>
+      <text class="lbl" x="420" y="620">● Comparar com a cadeira</text>
+      <text class="lbl" x="420" y="662">● Ouvir o histórico</text>
+      <text class="lbl" x="420" y="704">● Decidir pelo critério</text>
 
       <!-- Etapa 3 -->
       <g class="node" data-stage="3" tabindex="0" role="button" aria-label="3. Integrar">
         <circle class="main" cx="790" cy="470" r="110" fill="#3D6B58"/>
         <text class="num" x="790" y="418" text-anchor="middle" fill="#C3A862">3</text>
-        <text class="ttl" x="790" y="482" text-anchor="middle" fill="#F3F0E4" style="font-size:36px">Integrar</text>
+        <text class="ttl" x="790" y="482" text-anchor="middle" fill="#F3F0E4" style="font-size:30px">Integrar</text>
       </g>
-      <text class="lbl" x="690" y="210">● Contrato</text>
-      <text class="lbl" x="690" y="252">● Ficha da cadeira</text>
-      <text class="lbl" x="690" y="294">● 30, 60, 90</text>
+      <text class="lbl" x="690" y="210">● Acolhimento</text>
+      <text class="lbl" x="690" y="252">● Direcionamento</text>
+      <text class="lbl" x="690" y="294">● Acompanhamento 30, 60, 90</text>
 
       <!-- Etapa 4 -->
       <g class="node" data-stage="4" tabindex="0" role="button" aria-label="4. Direcionar">
         <circle class="main" cx="1110" cy="470" r="140" fill="#0E2C24"/>
         <text class="num" x="1110" y="410" text-anchor="middle" fill="#C3A862">4</text>
-        <text class="ttl" x="1110" y="484" text-anchor="middle" fill="#F3F0E4" style="font-size:40px">Direcionar</text>
+        <text class="ttl" x="1110" y="484" text-anchor="middle" fill="#F3F0E4" style="font-size:30px">Direcionar</text>
       </g>
       <text class="lbl" x="1000" y="690">● M1 a M4 · SBI</text>
       <text class="lbl" x="1000" y="732">● Acordo de entrega</text>
@@ -176,25 +177,29 @@
         <text class="num" x="1460" y="178" text-anchor="middle" fill="#C3A862">5</text>
         <text class="ttl" x="1460" y="242" text-anchor="middle" fill="#F3F0E4" style="font-size:30px">Acompanhar</text>
       </g>
-      <text class="lbl" x="1580" y="200">● Checkpoint · 1:1</text>
-      <text class="lbl" x="1580" y="242">● Sabe, pode ou quer</text>
+      <text class="lbl" x="1580" y="200">● 1:1 e checkpoints</text>
+      <text class="lbl" x="1580" y="242">● Registro de evidências e comportamentos</text>
+      <text class="lbl" x="1580" y="284">● Entender o que o colaborador precisa</text>
 
       <!-- Etapa 6 -->
       <g class="node" data-stage="6" tabindex="0" role="button" aria-label="6. Avaliar">
         <circle class="main" cx="1460" cy="700" r="105" fill="#C3A862"/>
         <text class="num" x="1460" y="648" text-anchor="middle" fill="#0E2C24">6</text>
-        <text class="ttl" x="1460" y="716" text-anchor="middle" fill="#0E2C24" style="font-size:36px">Avaliar</text>
+        <text class="ttl" x="1460" y="716" text-anchor="middle" fill="#0E2C24" style="font-size:30px">Avaliar</text>
       </g>
-      <text class="lbl" x="1580" y="700">● Registro em três linhas</text>
-      <text class="lbl" x="1580" y="742">● Sem surpresa</text>
+      <text class="lbl" x="1580" y="822">● Avaliar acordos estabelecidos</text>
+      <text class="lbl" x="1580" y="864">● Desenvolvimento, comportamentos e atitudes</text>
+      <text class="lbl" x="1580" y="906">● Desempenho e potencial</text>
 
       <!-- Etapa 7 -->
       <g class="node" data-stage="7" tabindex="0" role="button" aria-label="7. Desenvolver">
         <circle class="main" cx="1810" cy="470" r="115" fill="#A9C4A4"/>
         <text class="num" x="1810" y="418" text-anchor="middle" fill="#0E2C24">7</text>
-        <text class="lbl-b" x="1810" y="480" text-anchor="middle" style="font-size:24px">Desenvolver</text>
+        <text class="ttl" x="1810" y="480" text-anchor="middle" fill="#0E2C24" style="font-size:30px">Desenvolver</text>
       </g>
-      <text class="lbl" x="1706" y="622">PDI · Encontro 8</text>
+      <text class="lbl" x="1800" y="640">● PDI</text>
+      <text class="lbl" x="1800" y="682">● Rituais de acompanhamento</text>
+      <text class="lbl" x="1800" y="724">● Conversa de carreira</text>
 
       <!-- Etapa 8 -->
       <circle cx="2200" cy="560" r="115" fill="none" stroke="#C3A862" stroke-width="5"/>
@@ -203,8 +208,9 @@
         <text class="num" x="2200" y="508" text-anchor="middle" fill="#C3A862">8</text>
         <text class="ttl" x="2200" y="572" text-anchor="middle" fill="#F3F0E4" style="font-size:30px">Encerrar</text>
       </g>
-      <text class="lbl" x="2100" y="340" text-anchor="middle">A conversa é sua</text>
-      <text class="lbl" x="2100" y="380" text-anchor="middle">Percurso com evidência</text>
+      <text class="lbl" x="1990" y="340">● Extinção de vínculo</text>
+      <text class="lbl" x="1990" y="380">● Conversas diretas</text>
+      <text class="lbl" x="1990" y="420">● Clareza na comunicação</text>
     </svg>
   </div>
 
@@ -220,17 +226,17 @@
     <p>Cada etapa tem um gatilho, o seu papel e um entregável. O entregável de uma etapa é a entrada da seguinte. É um ciclo: desenvolver volta para direcionar, e encerrar volta para desenhar a cadeira.</p>
     <div class="wrap"><table class="tbl">
       <tr><th>Etapa</th><th>Gatilho</th><th>Seu papel</th><th>Entregável</th><th>Vira entrada de</th></tr>
-      <tr><td>1. Desenhar a cadeira</td><td>Vaga aberta ou função nova</td><td>Dizer o que é sucesso: o que a pessoa entrega, com que comportamento e medido por qual indicador</td><td>Descrição da cadeira, em uma página</td><td>Selecionar</td></tr>
-      <tr><td>2. Selecionar</td><td>Descrição pronta</td><td>Entrevistar pelo histórico. Se você não participa, entregue a descrição e peça a última entrevista</td><td>Decisão com critério</td><td>Integrar</td></tr>
-      <tr><td>3. Integrar</td><td>Primeiro dia</td><td>Apresentar o contrato de liderança (Encontro 3), a ficha da cadeira e o plano de 30, 60 e 90 dias</td><td>Plano 30, 60, 90</td><td>Direcionar</td></tr>
+      <tr><td>1. Desenhar a cadeira</td><td>Vaga aberta ou função nova</td><td>Dizer o que a pessoa entrega, com quais habilidades e atitudes, e o que é sucesso em 90 dias</td><td>Descrição da cadeira, em uma página</td><td>Selecionar</td></tr>
+      <tr><td>2. Selecionar</td><td>Descrição pronta</td><td>Comparar com a cadeira, ouvir o histórico e decidir pelo critério</td><td>Decisão com critério</td><td>Integrar</td></tr>
+      <tr><td>3. Integrar</td><td>Primeiro dia</td><td>Acolher com o trabalho, o time e o contexto. Direcionar com o contrato de liderança (Encontro 3) e a ficha da cadeira. Acompanhar o plano de 30, 60 e 90 dias</td><td>Plano 30, 60, 90</td><td>Direcionar</td></tr>
       <tr><td>4. Direcionar</td><td>Toda entrega relevante</td><td>Dizer o porquê e o quê. Usar M1 a M4 e SBI (Encontro 4), e combinar o acordo de entrega e o nível de delegação (Encontro 5)</td><td>Acordo de entrega</td><td>Acompanhar</td></tr>
-      <tr><td>5. Acompanhar</td><td>Checkpoint e 1:1 na agenda</td><td>Checar o combinado. Quando a entrega travar, classificar a causa com sabe, pode ou quer (Encontro 6)</td><td>Registro em três linhas</td><td>Avaliar</td></tr>
-      <tr><td>6. Avaliar</td><td>Fim de uma entrega ou de um ciclo</td><td>Comparar com o combinado, com evidência. Nada pode ser novidade na avaliação</td><td>Leitura com evidência</td><td>Desenvolver</td></tr>
-      <tr><td>7. Desenvolver</td><td>Lacuna ou próximo passo</td><td>Montar um plano com prazo e evidência. O PDI completo é construído no Encontro 8</td><td>PDI</td><td>Direcionar</td></tr>
-      <tr><td>8. Encerrar</td><td>O ciclo não se fecha mais</td><td>Conduzir a conversa, levar a evidência a quem decide e conferir o percurso antes da decisão</td><td>Desligamento documentado</td><td>Desenhar a cadeira</td></tr>
+      <tr><td>5. Acompanhar</td><td>Checkpoint e 1:1 na agenda</td><td>Manter 1:1 e checkpoints, registrar evidências e comportamentos, e entender o que o colaborador precisa</td><td>Registro em três linhas</td><td>Avaliar</td></tr>
+      <tr><td>6. Avaliar</td><td>Fim de uma entrega ou de um ciclo</td><td>Avaliar os acordos estabelecidos, o desenvolvimento, os comportamentos e atitudes, o desempenho e o potencial</td><td>Leitura com evidência</td><td>Desenvolver</td></tr>
+      <tr><td>7. Desenvolver</td><td>Lacuna ou próximo passo</td><td>Montar o PDI, manter os rituais de acompanhamento e fazer a conversa de carreira. O PDI completo é construído no Encontro 8</td><td>PDI</td><td>Direcionar</td></tr>
+      <tr><td>8. Encerrar</td><td>O ciclo não se fecha mais</td><td>Ter conversas diretas, com clareza na comunicação, e encerrar o vínculo com registro e evidência</td><td>Desligamento documentado</td><td>Desenhar a cadeira</td></tr>
     </table></div>
     <p style="font-size:13px;font-style:italic;color:#5b6470">Fonte: Larry Bossidy e Ram Charan, Execução: a disciplina para atingir resultados, Alta Books.</p>
-</div><div class="pane" role="tabpanel" data-i="1" hidden><p><strong>1. Desenhar a cadeira</strong></p><ol class="steps"><li>Preencha a descrição da cadeira em uma página.</li><li>Confira se ela faz sentido sem o nome de quem ocupava a função.</li><li>Entregue a descrição a quem vai selecionar.</li></ol><p><strong>2. Selecionar</strong></p><ol class="steps"><li>Entreviste pelo histórico: pergunte o que a pessoa já fez, não o que ela faria.</li><li>Confira técnica, caráter e comprometimento.</li><li>Peça três coisas que a pessoa fez errado no trabalho e o que mudou depois de cada uma.</li><li>Registre a decisão com o critério usado.</li></ol><p><strong>3. Integrar</strong></p><ol class="steps"><li>Monte o plano de 30, 60 e 90 dias antes do primeiro dia.</li><li>Apresente o contrato de liderança na primeira semana.</li><li>Dê o primeiro feedback em SBI por volta do dia 60.</li><li>Faça a conversa de confirmação no dia 90.</li></ol><p><strong>4. Direcionar</strong></p><ol class="steps"><li>Explique o porquê de cada entrega.</li><li>Escolha o nível de delegação para essa entrega.</li><li>Preencha o acordo de entrega.</li><li>Peça que a pessoa devolva o combinado com as próprias palavras.</li></ol><p><strong>5. Acompanhar</strong></p><ol class="steps"><li>Mantenha o 1:1 na agenda.</li><li>Confira os checkpoints combinados.</li><li>Quando a entrega travar, classifique a causa: a pessoa sabe, pode ou quer?</li><li>Registre em três linhas o que foi combinado, o que aconteceu e qual evidência mostra isso.</li></ol><p><strong>6. Avaliar</strong></p><ol class="steps"><li>Reúna os registros do período inteiro, não só do último mês.</li><li>Compare com o acordo de entrega.</li><li>Separe desempenho de potencial.</li><li>Confira os vieses: recência, halo e similaridade.</li><li>Conduza a avaliação em 1:1. Nada novo pode aparecer nela.</li></ol><p><strong>7. Desenvolver</strong></p><ol class="steps"><li>Classifique a lacuna: a pessoa sabe, pode ou quer?</li><li>Defina o que desenvolver, como e até quando.</li><li>Combine a evidência de progresso.</li><li>Registre o plano. O PDI completo é construído no Encontro 8.</li></ol><p><strong>8. Encerrar</strong></p><ol class="steps"><li>Confira se a pessoa conhecia o indicador pelo qual era medida.</li><li>Reúna a evidência registrada e confirme se houve plano com prazo.</li><li>Converse com a pessoa de forma breve e clara, sem lista de justificativas.</li><li>Se a decisão não for sua, leve a evidência a quem decide.</li><li>Registre a decisão e comunique o time no mesmo dia.</li><li>Revise a ficha da cadeira com quem sai. A cadeira volta para a etapa 1.</li></ol></div><div class="pane" role="tabpanel" data-i="2" hidden><h3>Glossário das ferramentas citadas</h3>
+</div><div class="pane" role="tabpanel" data-i="1" hidden><p><strong>1. Desenhar a cadeira</strong></p><ol class="steps"><li>Preencha a descrição da cadeira em uma página.</li><li>Confira se ela faz sentido sem o nome de quem ocupava a função.</li><li>Entregue a descrição a quem vai selecionar.</li></ol><p><strong>2. Selecionar</strong></p><ol class="steps"><li>Compare a pessoa com a descrição da cadeira, e não com quem a ocupava.</li><li>Ouça o que ela já fez e o que mudou depois de cada situação difícil.</li><li>Decida pelo critério e registre o motivo.</li></ol><p><strong>3. Integrar</strong></p><ol class="steps"><li>Acolha: apresente o trabalho, o time e o contexto no primeiro dia.</li><li>Direcione: entregue o contrato de liderança e a ficha da cadeira na primeira semana.</li><li>Acompanhe: monte o plano de 30, 60 e 90 dias, dê o primeiro feedback em SBI por volta do dia 60 e faça a conversa de confirmação no dia 90.</li></ol><p><strong>4. Direcionar</strong></p><ol class="steps"><li>Explique o porquê de cada entrega.</li><li>Escolha o nível de delegação para essa entrega.</li><li>Preencha o acordo de entrega.</li><li>Peça que a pessoa devolva o combinado com as próprias palavras.</li></ol><p><strong>5. Acompanhar</strong></p><ol class="steps"><li>Mantenha o 1:1 e os checkpoints na agenda.</li><li>Registre evidências e comportamentos em três linhas.</li><li>Entenda o que o colaborador precisa para cumprir o combinado. Quando a entrega travar, classifique a causa: sabe, pode ou quer?</li></ol><p><strong>6. Avaliar</strong></p><ol class="steps"><li>Avalie os acordos estabelecidos com o registro do período inteiro, não só do último mês.</li><li>Avalie o desenvolvimento, os comportamentos e as atitudes.</li><li>Separe desempenho de potencial.</li><li>Confira os vieses: recência, halo e similaridade.</li><li>Conduza a avaliação em 1:1. Nada novo pode aparecer nela.</li></ol><p><strong>7. Desenvolver</strong></p><ol class="steps"><li>Monte o PDI com prazo e evidência. O PDI completo é construído no Encontro 8.</li><li>Mantenha os rituais de acompanhamento na agenda.</li><li>Faça a conversa de carreira e combine o próximo passo.</li></ol><p><strong>8. Encerrar</strong></p><ol class="steps"><li>Tenha conversas diretas, com fatos e sem rodeios.</li><li>Use clareza na comunicação: o que muda, a partir de quando e quem decide.</li><li>Registre a evidência e a decisão, e comunique o time no mesmo dia.</li><li>Se a decisão não for sua, leve a evidência a quem decide.</li><li>Encerre o vínculo com registro. Revise a ficha da cadeira com quem sai. A cadeira volta para a etapa 1.</li></ol></div><div class="pane" role="tabpanel" data-i="2" hidden><h3>Glossário das ferramentas citadas</h3>
     <p>Cada ferramenta foi apresentada no encontro indicado. Use este quadro para consulta rápida.</p>
     <div class="wrap"><table class="tbl">
       <tr><th>Ferramenta</th><th>O que é</th><th>Encontro</th></tr>
@@ -255,16 +261,20 @@
 <footer>Conteúdo do Encontro 7 da mentoria Virei líder, e agora? · Metodologia LIA</footer>
 
 <script>
+// Pasta onde ficam os HTML e PDFs das ferramentas. Vazio = mesma pasta desta página.
+const BASE = "";
+
 const ETAPAS = {
   1: {
     nome: "Desenhar a cadeira", fase: "Antes de entrar",
     objetivo: "Definir o que é sucesso na função antes de alguém ocupá-la.",
-    fazer: ["Descrever a entrega principal, o comportamento esperado e o indicador de cada um.", "Dizer a parte ruim da vaga, que precisa ser dita."],
+    fazer: ["Descrever a entrega principal, as habilidades e atitudes esperadas e o que é sucesso em 90 dias.", "Dizer a parte ruim da vaga, que precisa ser dita."],
     atuar: ["O líder escreve o conteúdo da descrição."],
     processo: ["Preencher a descrição da cadeira em uma página.", "Conferir se ela faz sentido sem o nome de quem ocupava.", "Entregar a descrição a quem vai selecionar."],
-    perguntas: ["Que resultado a pessoa precisa ter entregado em 90 dias?", "Por qual indicador isso será medido?", "Qual comportamento não pode faltar, e como ele será observado?", "Qual é a parte ruim da vaga, que precisa ser dita?"],
+    perguntas: ["Que resultado a pessoa precisa ter entregado em 90 dias?", "Quais habilidades são indispensáveis para essa cadeira?", "Quais atitudes não podem faltar, e como você vai observá-las?", "Qual é a parte ruim da vaga, que precisa ser dita?"],
     entregavel: "Descrição da cadeira em uma página.",
     alerta: "Descrição que cita só habilidade técnica.",
+    ferramentas: [{t: "Descrição de função individual", f: "https://eloysekonell.com.br/files/descricao-de-funcao-individual.pdf"}, {t: "Desenhando a cadeira", f: "https://eloysekonell.com.br/files/desenhando-a-cadeira.pdf"}],
     programa: "Encontro 7, abertura do ciclo."
   },
   2: {
@@ -272,21 +282,23 @@ const ETAPAS = {
     objetivo: "Escolher pelo histórico da pessoa, não pela impressão da entrevista.",
     fazer: ["Trocar perguntas de intenção por perguntas sobre fatos passados.", "Conferir técnica, caráter e comprometimento."],
     atuar: ["O líder participa da última entrevista.", "Se não participa, entrega a descrição da cadeira a quem seleciona e pede essa etapa."],
-    processo: ["Aplicar o roteiro de entrevista pelo histórico.", "Avaliar técnica, caráter e comprometimento.", "Pedir três coisas que a pessoa fez errado no trabalho, e o que mudou depois de cada uma.", "Registrar a decisão com o critério usado."],
-    perguntas: ["Conte uma situação em que o prazo apertou. O que você fez e qual foi o resultado?", "Conte três coisas que você fez errado no trabalho. O que mudou depois de cada uma?", "Qual é a parte difícil desta função?"],
+    processo: ["Comparar a pessoa com a descrição da cadeira, e não com quem a ocupava.", "Ouvir o que ela já fez e o que mudou depois de cada situação difícil.", "Decidir pelo critério e registrar o motivo."],
+    perguntas: ["Conte uma situação em que o prazo apertou. O que você fez e qual foi o resultado?", "Conte três situações de trabalho em que você mudou de rota. O que mudou depois?", "Qual é a parte difícil desta função?"],
     entregavel: "Decisão com critério registrado.",
     alerta: "Decisão tomada sem critério escrito.",
+    ferramentas: [{t: "Guia de entrevista", f: "https://eloysekonell.com.br/files/guia-de-entrevista.pdf"}, {t: "Roteiro da entrevista", f: "https://eloysekonell.com.br/files/roteiro-da-entrevista.pdf"}],
     programa: "Encontro 7, descrição da cadeira como base da entrevista."
   },
   3: {
     nome: "Integrar", fase: "No time",
     objetivo: "A pessoa entender rápido o trabalho, o time e o que se espera dela.",
-    fazer: ["Apresentar o trabalho, não só a empresa.", "Combinar o que é sucesso em 30, 60 e 90 dias."],
+    fazer: ["Acolher: apresentar o trabalho, o time e o contexto no primeiro dia.", "Direcionar: entregar o contrato de liderança e o que é sucesso nos primeiros 30 dias.", "Acompanhar: combinar o plano de 30, 60 e 90 dias e fazer as conversas de checagem."],
     atuar: ["O líder entrega o contrato de liderança (Encontro 3) e a ficha da cadeira."],
     processo: ["Montar o plano de 30, 60 e 90 dias antes do primeiro dia.", "Apresentar o contrato na primeira semana.", "Fazer o primeiro feedback estruturado por volta do dia 60.", "Fazer a conversa de confirmação no dia 90."],
     perguntas: ["O que a pessoa precisa saber para trabalhar bem em 30 dias?", "Qual é a primeira entrega própria?", "Em qual nível de delegação ela deve estar em 90 dias?"],
     entregavel: "Plano de 30, 60 e 90 dias e ficha da cadeira.",
     alerta: "A pessoa aprende o time sem contexto nem prioridades claras.",
+    ferramentas: [{t: "Contrato de liderança", f: "https://eloysekonell.com.br/files/contrato-de-lideranca.pdf"}, {t: "Os 13 comportamentos da confiança", f: "https://eloysekonell.com.br/files/13-comportamentos-da-confianca.pdf"}],
     programa: "Encontros 3 e 5."
   },
   4: {
@@ -298,50 +310,55 @@ const ETAPAS = {
     perguntas: ["Qual resultado eu espero, e o que a pessoa decide sozinha?", "Em qual nível de delegação ela está nesta entrega?", "Ela devolveu o combinado com as próprias palavras?", "O que eu vou parar de fazer para ela avançar?"],
     entregavel: "Acordo de entrega.",
     alerta: "A pessoa repete o pedido sem entender o porquê, ou devolve a entrega ao líder.",
+    ferramentas: [{t: "Meu estilo de liderança", f: "https://eloysekonell.com.br/meu-estilo-de-lideranca/"}, {t: "Quadro Time - M1", f: "https://eloysekonell.com.br/quadro-do-time/"}, {t: "Guia de maturidade M1 a M4", f: "https://eloysekonell.com.br/files/guia-maturidade-m1-a-m4.pdf"}, {t: "Jogo dos 7 níveis de delegação", f: "https://eloysekonell.com.br/jogo-da-delegacao/"}, {t: "Modelo SBI", f: "https://eloysekonell.com.br/files/modelo-sbi.pdf"}, {t: "Infográfico: como o líder delega sem largar", f: "https://eloysekonell.com.br/files/infografico-lider-delegacao.pdf"}],
     programa: "Encontros 4 e 5."
   },
   5: {
     nome: "Acompanhar", fase: "No time",
     objetivo: "Manter o combinado andando sem virar controle.",
-    fazer: ["Checar os checkpoints combinados.", "Corrigir desvios e cobrar o que não foi entregue."],
+    fazer: ["Manter o 1:1 e os checkpoints combinados.", "Registrar evidências e comportamentos, e entender o que a pessoa precisa."],
     atuar: ["Acompanhar não é controlar.", "Pergunte se a pessoa quer ajuda e corrija sem assumir a tarefa."],
     processo: ["Manter o 1:1 na agenda.", "Quando a entrega travar, classificar a causa com sabe, pode ou quer e o ciclo da entrega que travou (Encontro 6).", "Registrar em três linhas o que foi combinado e o que aconteceu."],
     perguntas: ["O que está acontecendo de fato?", "A pessoa sabe, pode ou quer?", "O que o líder precisa fazer para ela conseguir?", "Qual evidência mostra que a entrega está andando?"],
     entregavel: "Registro em três linhas.",
     alerta: "O 1:1 é cancelado na primeira urgência, ou o checkpoint vira vigilância.",
+    ferramentas: [{t: "Agenda do líder", f: "https://eloysekonell.com.br/agenda-do-lider/"}, {t: "Ciclo da entrega que travou", f: "https://eloysekonell.com.br/files/ciclo-da-entrega-que-travou.pdf"}],
     programa: "Encontro 5 (checkpoint e 1:1) e Encontro 6 (sabe, pode ou quer)."
   },
   6: {
     nome: "Avaliar", fase: "No time",
     objetivo: "Dar uma leitura com evidência, sem surpresa para a pessoa.",
-    fazer: ["Comparar o resultado com o combinado.", "Usar o registro do período inteiro, não só do último mês."],
+    fazer: ["Avaliar os acordos estabelecidos com o registro do período inteiro.", "Avaliar desenvolvimento, comportamentos e atitudes, e separar desempenho de potencial."],
     atuar: ["Nada novo pode aparecer na avaliação: tudo já foi dito em 1:1."],
     processo: ["Reunir os registros do período.", "Comparar com o acordo de entrega.", "Separar desempenho de potencial.", "Conferir os vieses: recência, halo e similaridade.", "Conduzir a avaliação em 1:1."],
     perguntas: ["O que foi combinado e o que foi entregue?", "Qual evidência sustenta cada leitura?", "Estou olhando o período inteiro ou só o último mês?", "Existe algo nesta avaliação que a pessoa ainda não ouviu?"],
     entregavel: "Leitura com evidência.",
     alerta: "A pessoa se surpreende na avaliação.",
+    ferramentas: [{t: "Registro em três linhas", f: "https://eloysekonell.com.br/files/registro-em-tres-linhas.pdf"}, {t: "Diagnóstico da entrega que travou", f: "https://eloysekonell.com.br/files/diagnostico-da-entrega-que-travou.pdf"}],
     programa: "Encontro 6 (vieses e registro) e Encontro 7 (etapa Avaliar)."
   },
   7: {
     nome: "Desenvolver", fase: "No time",
     objetivo: "Transformar uma lacuna em plano com prazo e evidência.",
-    fazer: ["Classificar a lacuna: sabe, pode ou quer.", "Escolher a ação de desenvolvimento."],
+    fazer: ["Montar o PDI com prazo e evidência.", "Manter os rituais de acompanhamento.", "Fazer a conversa de carreira."],
     atuar: ["O líder é responsável pelo plano."],
     processo: ["Classificar a lacuna.", "Definir o que desenvolver, como e até quando.", "Combinar a evidência de progresso.", "Registrar o plano."],
     perguntas: ["O que a pessoa precisa aprender, e em que prazo?", "Quem além do líder pode ensinar?", "O que o líder precisa remover para ela conseguir?"],
     entregavel: "Plano de desenvolvimento com prazo. O PDI completo é construído no Encontro 8.",
     alerta: "Desenvolvimento apenas como intenção, sem prazo nem evidência.",
+    ferramentas: [{t: "Meu PDI", f: "https://eloysekonell.com.br/meu-pdi/"}, {t: "Meus motivadores", f: "https://eloysekonell.com.br/meus-motivadores/"}, {t: "Ciclo da entrega que travou", f: "https://eloysekonell.com.br/files/ciclo-da-entrega-que-travou.pdf"}],
     programa: "Encontro 8 (PDI). O desenvolvimento volta para Direcionar com a nova entrega."
   },
   8: {
     nome: "Encerrar", fase: "Na saída",
     objetivo: "Concluir o ciclo com clareza, respeito e registro.",
-    fazer: ["Conduzir a conversa de forma breve e clara.", "Evitar lista de justificativas."],
+    fazer: ["Ter conversas diretas, com clareza na comunicação.", "Encerrar o vínculo com registro e evidência."],
     atuar: ["A conversa é do líder.", "Se a decisão não for do líder, ele leva a evidência a quem decide."],
     processo: ["Conferir se a pessoa conhecia o indicador.", "Reunir a evidência registrada.", "Conduzir a conversa.", "Confirmar se houve plano com prazo.", "Registrar a decisão e comunicar o time no mesmo dia.", "Revisar a cadeira com quem sai, usando a ficha de continuidade."],
     perguntas: ["A pessoa sabia por qual indicador era medida?", "Há evidência de que houve tentativa de desenvolvimento?", "A decisão é do líder ou de quem decide?", "Quem cobre a função a partir de amanhã?"],
     entregavel: "Desligamento documentado, com o percurso de evidências. A cadeira volta para a etapa 1 com a ficha revista.",
     alerta: "Decisão sem percurso, ou conversa adiada.",
+    ferramentas: [{t: "Percurso antes da decisão de encerrar", f: "https://eloysekonell.com.br/files/percurso-antes-da-decisao-de-encerrar.pdf"}, {t: "Conversa difícil em SBI", f: "https://eloysekonell.com.br/files/conversa-dificil-em-sbi.pdf"}],
     programa: "Encontro 7 (percurso antes da decisão) e ciclo que recomeça em Desenhar a cadeira."
   }
 };
@@ -371,6 +388,30 @@ function render(id){
     box.appendChild(lista);
     c.appendChild(box);
   });
+  if(e.ferramentas && e.ferramentas.length){
+    const box = document.createElement("div");
+    box.className = "box wide";
+    const h = document.createElement("h3");
+    h.textContent = "Ferramentas desta etapa";
+    box.appendChild(h);
+    const ul = document.createElement("ul");
+    e.ferramentas.forEach(f => {
+      const li = document.createElement("li");
+      if(f.f){
+        const a = document.createElement("a");
+        a.href = /^https?:\/\//.test(f.f) ? f.f : BASE + encodeURI(f.f);
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = f.t;
+        li.appendChild(a);
+      } else {
+        li.textContent = f.t;
+      }
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+    c.appendChild(box);
+  }
   const fim = [
     ["Entregável", e.entregavel],
     ["Sinal de alerta", e.alerta],
